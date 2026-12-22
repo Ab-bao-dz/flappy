@@ -115,6 +115,12 @@
     </style>
 </head>
 <body>
+    <script>
+  if ('serviceWorker' in navigator) {
+    navigator.serviceWorker.register('./sw.js');
+  }
+</script>
+
 <div id="app">
     <canvas id="c" width="320" height="568"></canvas>
     <div id="ui">
